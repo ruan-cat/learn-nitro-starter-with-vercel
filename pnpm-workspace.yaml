@@ -1,5 +1,5 @@
 allowBuilds:
   esbuild: true
   sharp: true
-  simple-git-hooks: true
+  simple-git-hooks: false
   workerd: true
