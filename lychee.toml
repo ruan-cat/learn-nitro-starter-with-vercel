@@ -30,4 +30,5 @@ exclude_path = [
 
 # 单条 URL 级排除示例：代码块里的示意文本（如 `[file://.cjs]`）会被 lychee 当成引用式链接解析，
 # 按需追加正则。配置优先级高于命令行：联网时用 `--offline=false` 覆盖，单独加 `--offline` 无效。
-# exclude = ['^file://\.cjs']
+# `文档。@AGENTS.md` 是给 agent 的提及，不是文件链接。lychee 收成的 URL 是百分号编码，正则要匹配里面的 `@AGENTS.md`。
+exclude = ['@AGENTS\.md']
