@@ -1,6 +1,6 @@
 # Nitro v3 学习项目
 
-本仓用于练习 Nitro v3、Neon 与 Drizzle，部署目标为 Vercel 和 Cloudflare Workers。使用 `nitro` 包，Node.js `>=22.14.0`，pnpm 版本以 [package.json](package.json) 的 `packageManager` 为准。
+本仓用于练习 Nitro v3、Neon 与 Drizzle，部署目标为 Vercel 和 Cloudflare Workers。使用 `nitro` 包，Node.js `>=24.24.0`，pnpm 版本以 [package.json](package.json) 的 `packageManager` 为准。
 
 ## 接口开发
 

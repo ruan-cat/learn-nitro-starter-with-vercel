@@ -6,7 +6,7 @@
 	"version": "0.1.0",
 	"packageManager": "pnpm@12.4.1",
 	"engines": {
-		"node": ">=22.14.0"
+		"node": ">=24.24.0"
 	},
 	"scripts": {
 		"up-taze": "pnpm up @ruan-cat/taze-config -L && npx taze -r",
