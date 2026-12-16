@@ -1,5 +1,5 @@
 ---
-name: nitro-api-development
+name: use-nitro
 description: 使用 Nitro v3 框架编写服务端接口。当用户需要创建 Nitro 接口、初始化 Nitro 配置、或咨询 Nitro 开发规范时使用此技能。适用于纯后端 Nitro 项目初始化、Vite 项目全栈化、接口开发与维护。
 ---
 

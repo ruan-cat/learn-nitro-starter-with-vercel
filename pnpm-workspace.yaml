@@ -1,5 +1,10 @@
+packages: []
+
 allowBuilds:
   esbuild: true
   sharp: true
   simple-git-hooks: false
   workerd: true
+
+minimumReleaseAgeExclude:
+  - "@ruan-cat/commitlint-config@5.2.0"
