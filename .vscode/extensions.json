@@ -1,0 +1,4 @@
+{
+	"recommendations": ["oxc.oxc-vscode", "rvben.rumdl", "EditorConfig.EditorConfig"],
+	"unwantedRecommendations": ["esbenp.prettier-vscode"]
+}
