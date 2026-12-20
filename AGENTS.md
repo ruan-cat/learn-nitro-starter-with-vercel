@@ -10,6 +10,7 @@
 
 ## 命令与部署
 
+- `pnpm format` 先跑 `rumdl fmt --no-cache .`（仅 MD089），再跑 `oxfmt --write .`。配置在根目录 `.oxfmtrc.json` 与 `.rumdl.toml`。
 - `pnpm dev` 启动本地 8080 端口。需要生成 Nitro 类型时运行 `pnpm exec nitro prepare`，仓库 `pnpm prepare` 还会安装 Git 钩子。
 - `pnpm build` 或 `pnpm build:vercel` 使用 `vercel` preset，`pnpm build:cloudflare` 使用 `cloudflare_module`。产物在 `.output/`，`pnpm preview` 运行 `.output/server/index.mjs`。
 - [README 的 Vercel 说明](README.md#vercel-云部署说明) 记录当前 Git 集成。推送 `main` 会自动构建和发布生产环境，`pnpm run git:dev-2-main` 也会推送并触发发布。执行前确认授权覆盖目标和操作。

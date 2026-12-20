@@ -14,6 +14,12 @@ This directory is a brief example of [Nitro](https://nitro.build/) that can be d
 - Node.js >= 20
 - 使用 Nitro v3（依赖包已从 `nitropack` 更名为 `nitro`）
 
+## 格式化
+
+- `pnpm format`：先执行 `rumdl fmt --no-cache .`（仅 MD089 中英数字间距），再执行 `oxfmt --write .`。
+- 配置文件：根目录 `.oxfmtrc.json`、`.rumdl.toml`。
+- 提交前由 lint-staged 格式化暂存文件；工作区保存使用 Oxc 与 rumdl。普通 Markdown 与长 Markdown 使用同一套规则。
+
 ## Deploy Your Own
 
 Deploy your own Nitro project with Vercel.
