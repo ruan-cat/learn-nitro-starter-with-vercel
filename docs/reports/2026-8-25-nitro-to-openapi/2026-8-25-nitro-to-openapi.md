@@ -379,7 +379,7 @@ npm 上检索到的唯一 Nitro 专用 OpenAPI 插件，但存在明显短板：
 
 ### 12.2 版本升级建议
 
-- 当前 `nitro@3.0.1-alpha.1`（2025 年 10 月-2026 年 1 月的 alpha 线）。
+- 当前 `nitro@3.0.1-alpha.1`（2025 年 10 月 -2026 年 1 月的 alpha 线）。
 - v3 已进入 **日期式 beta 线**（如 `3.0.260522-beta`，2026-05-22 发布），官方口径「v3 beta track is considered stable for most workloads，稳定版 v3.0 在即」。
 - **建议**：在本次 OpenAPI 落地验证通过后，评估升级到最新 beta（或等待 stable）。升级注意点：beta 线对 route-meta 去重、routing-meta import 去重等有修复（曾出现 handlers 重复导致 spec 异常），升级后务必回归 `/_openapi.json` 内容完整性。
 - 升级命令参考：`pnpm up nitro`（或按项目惯例使用 `pnpm up-taze`），升级前用 `pnpm prepare` 重新生成类型。
