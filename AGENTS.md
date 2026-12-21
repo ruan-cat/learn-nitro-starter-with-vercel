@@ -25,4 +25,4 @@
 ## 仓内入口
 
 - 已验证的事故用全局 `record-bug-fix-memory` 技能记录。首次记录时在 `docs/incidents/` 创建案例和 README.md 索引，更新根指令需另获授权。
-- OpenSpec 使用全局 `openspec` 技能，仓内不复制 `openspec-*`。Markdown 报告放 [docs/reports](docs/reports/)，文件名用 `YYYY-MM-DD-英文短横线名.md`，标题含日期，开头标记 Agent 与模型，日志代码块标记 `log`。
+- OpenSpec 使用全局 `openspec` 技能，仓内不复制 `openspec-*`。Markdown 报告放 [docs/reports](docs/reports/)，文件名用 `YY-MMDD-英文短横线名.md`，标题含日期，开头标记 Agent 与模型，日志代码块标记 `log`。
