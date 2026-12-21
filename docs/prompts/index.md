@@ -134,13 +134,13 @@ WebSearch hook returned blocking error
 
 ## 005 <!-- 移交给其他部分继续做 WorkBuddy正在做 --> 调研合适的 nitro 接口生成接口请求信息表的工具
 
-<!-- 有效产出: docs\reports\2026-8-25-nitro-to-openapi\2026-8-25-nitro-to-openapi.md -->
+<!-- 有效产出: docs\reports\26-0825-nitro-to-openapi\26-0825-nitro-to-openapi.md -->
 
 我已经很熟练的使用 nitro v3 这个 serverless 接口开发工具，开发了很多接口了。但是我没办法批量生成类似于 openapi 这样的 json 信息表。只要能生成类似于 openapi 这样的 json 信息表，我就能找到其他合适的工具来生成 api 接口文档了。
 
 请你帮我在 github 内，或者是 npm 内，找到合适的方案，实现将 nitro 接口转换成接口文档信息。
 
-将你的调研信息，都写到 `docs\reports\2026-8-25-nitro-to-openapi` 内。
+将你的调研信息，都写到 `docs\reports\26-0825-nitro-to-openapi` 内。
 
 ---
 
@@ -172,11 +172,11 @@ const pkgVersion: string = JSON.parse(fs.readFileSync(path.resolve(__dirname, "p
 
 ## 006 <!-- 已完成 WorkBuddy正在做 --> 调研并分析项目的 nitro 使用和批量升级策略
 
-整体调研一下我们 `D:\code\ruan-cat` 一大堆项目的 nitro 使用情况，我只要知道那么多 node 项目的子包，用的 nitro 版本时多少。我想得知其他项目用 nitro v3 包的版本是多少。我需要大概了解清楚这个版本差距。把这个调研结果单独写到独立的报告内，在 `docs\reports\2026-8-25-nitro-to-openapi` 目录内编写独立的报告；
+整体调研一下我们 `D:\code\ruan-cat` 一大堆项目的 nitro 使用情况，我只要知道那么多 node 项目的子包，用的 nitro 版本时多少。我想得知其他项目用 nitro v3 包的版本是多少。我需要大概了解清楚这个版本差距。把这个调研结果单独写到独立的报告内，在 `docs\reports\26-0825-nitro-to-openapi` 目录内编写独立的报告；
 
 ---
 
-根据 `docs\reports\2026-8-25-nitro-to-openapi\2026-8-25-ruan-cat-projects-nitro-version-scan.md` ，文档，我准备批量升级每一个项目的 nitro 包，升级到最新的 260610-beta 包。这期间会有什么风险和危险么？你把风险，危险，和升级计划，都按照各自的项目做分类，写单独的 markdown，写到 `docs\reports\2026-8-25-nitro-to-openapi\up-to-latest-nitro` 这个目录内，供我专门分析处理。
+根据 `docs\reports\26-0825-nitro-to-openapi\2026-8-25-ruan-cat-projects-nitro-version-scan.md` ，文档，我准备批量升级每一个项目的 nitro 包，升级到最新的 260610-beta 包。这期间会有什么风险和危险么？你把风险，危险，和升级计划，都按照各自的项目做分类，写单独的 markdown，写到 `docs\reports\26-0825-nitro-to-openapi\up-to-latest-nitro` 这个目录内，供我专门分析处理。
 其中，我不升级，不管理 `01s-11comm-app（unibest）` 项目，这个项目被我在 github 层面归档冻结了，不做处理，你处理了也无法 git commit 和 git push 的，所以没有意义；
 
 ## 007 <!-- TODO: -->
