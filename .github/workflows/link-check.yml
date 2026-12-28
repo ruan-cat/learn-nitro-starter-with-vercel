@@ -31,11 +31,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: 生成 Markdown 输入清单
+        run: node scripts/check-links.mjs --list > "$RUNNER_TEMP/lychee-inputs.txt"
+
       - name: 安装 lychee
         uses: lycheeverse/lychee-action@v2
         with:
           # 注意：lychee.toml 里 offline = true，因此这里只校验本地文件，不发起网络请求
-          args: --offline --no-progress --config lychee.toml "**/*.md"
+          args: --offline --no-progress --config lychee.toml --files-from "${{ runner.temp }}/lychee-inputs.txt"
           fail: true
 
   # ── 第二道：外链体检（软告警）───────────────────────────────────────
@@ -53,6 +56,9 @@ jobs:
           key: lychee-${{ github.run_id }}
           restore-keys: lychee-
 
+      - name: 生成 Markdown 输入清单
+        run: node scripts/check-links.mjs --list > "$RUNNER_TEMP/lychee-inputs.txt"
+
       - name: 检查外链
         uses: lycheeverse/lychee-action@v2
         with:
@@ -61,7 +67,7 @@ jobs:
           args: >-
             --offline=false --no-progress --cache --max-cache-age 7d
             --max-concurrency 32 --timeout 20 --max-retries 2
-            --accept 200,206,429 --config lychee.toml "**/*.md"
+            --accept 200,206,429 --config lychee.toml --files-from "${{ runner.temp }}/lychee-inputs.txt"
           # 外链失效通常是上游站点改动，不应阻塞合并
           fail: false
         env:

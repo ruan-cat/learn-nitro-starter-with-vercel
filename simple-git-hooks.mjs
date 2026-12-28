@@ -13,7 +13,7 @@ export default {
 	 * @see https://fabric.modyqyw.top/zh-Hans/guide/git/commitlint.html#%E6%95%B4%E5%90%88-simple-git-hooks
 	 */
 	"pre-commit":
-		'lychee --config lychee.toml --no-progress "**/*.md" && pnpm exec lint-staged --config ./lint-staged.config.js --concurrent false',
+		"node scripts/check-links.mjs && pnpm exec lint-staged --config ./lint-staged.config.js --concurrent false",
 	"commit-msg": 'pnpm exec commitlint --edit "${1}"',
 
 	/**
